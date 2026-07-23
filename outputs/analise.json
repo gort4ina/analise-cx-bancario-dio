@@ -1,0 +1,218 @@
+{
+  "metadados": {
+    "base": "SIMULADA",
+    "periodo_inicial": "2026-04-02",
+    "periodo_final": "2026-06-14",
+    "total_feedbacks": 60,
+    "metodo": "Classificação determinística por regras e palavras-chave visíveis no código."
+  },
+  "indicadores": {
+    "nota_media": 2.38,
+    "sentimentos": {
+      "Negativo": 41,
+      "Positivo": 16,
+      "Neutro": 3
+    },
+    "urgencias": {
+      "Baixa": 33,
+      "Alta": 11,
+      "Média": 16
+    },
+    "produtos": {
+      "Pix": 20,
+      "Cartão": 21,
+      "Conta Corrente": 19
+    }
+  },
+  "insights": [
+    {
+      "Tema": "Instabilidade ou atraso do Pix",
+      "Produto": "Pix",
+      "Sentimento": "Negativo",
+      "Nível de Urgência": "Alta",
+      "Quantidade": 9,
+      "Evidência": "“O valor saiu da conta, mas o destinatário não recebeu e não informaram prazo para solução.”",
+      "Ação Sugerida": "Produto: exibir status, prazo e orientação acionável para transações pendentes. Atendimento: roteiro único para rastreio e prazo de retorno."
+    },
+    {
+      "Tema": "Segurança e contestação",
+      "Produto": "Cartão",
+      "Sentimento": "Negativo",
+      "Nível de Urgência": "Alta",
+      "Quantidade": 7,
+      "Evidência": "“Apareceu uma compra que não reconheço na fatura e não encontrei um jeito rápido de contestar pelo aplicativo.”",
+      "Ação Sugerida": "Produto: destacar bloqueio e contestação no app. Atendimento: priorizar suspeita de fraude e explicar etapas e prazos."
+    },
+    {
+      "Tema": "Acesso e autenticação",
+      "Produto": "Conta Corrente",
+      "Sentimento": "Negativo",
+      "Nível de Urgência": "Alta",
+      "Quantidade": 4,
+      "Evidência": "“O código de acesso não chega e fiquei bloqueado fora da conta.”",
+      "Ação Sugerida": "Produto: oferecer recuperação de acesso e alternativa à biometria. Atendimento: roteiro específico para desbloqueio e falhas pós-atualização."
+    },
+    {
+      "Tema": "Cobranças e fatura",
+      "Produto": "Cartão",
+      "Sentimento": "Negativo",
+      "Nível de Urgência": "Média",
+      "Quantidade": 6,
+      "Evidência": "“Paguei a fatura e o limite ainda não foi liberado. Preciso usar o cartão hoje.”",
+      "Ação Sugerida": "Produto: tornar cobranças, taxas e contestação mais visíveis. Atendimento: padronizar respostas e acompanhamento até o desfecho."
+    },
+    {
+      "Tema": "Falhas e desempenho do app",
+      "Produto": "Conta Corrente",
+      "Sentimento": "Negativo",
+      "Nível de Urgência": "Média",
+      "Quantidade": 5,
+      "Evidência": "“O app fecha quando tento anexar um documento para atualizar o cadastro.”",
+      "Ação Sugerida": "Produto: corrigir encerramentos, tela branca e lentidão nos fluxos citados. Atendimento: registrar versão, aparelho e etapa da falha."
+    },
+    {
+      "Tema": "Comprovante do Pix",
+      "Produto": "Pix",
+      "Sentimento": "Negativo",
+      "Nível de Urgência": "Média",
+      "Quantidade": 3,
+      "Evidência": "“O comprovante do Pix não abre e o atendimento pediu para eu tentar mais tarde.”",
+      "Ação Sugerida": "Produto: corrigir abertura e compartilhamento do comprovante. Atendimento: disponibilizar caminho alternativo para emissão."
+    },
+    {
+      "Tema": "Limite do cartão",
+      "Produto": "Cartão",
+      "Sentimento": "Negativo",
+      "Nível de Urgência": "Média",
+      "Quantidade": 3,
+      "Evidência": "“Meu limite diminuiu sem uma explicação que eu consiga entender.”",
+      "Ação Sugerida": "Produto: esclarecer prazo de recomposição e alterações de limite. Atendimento: informar regra aplicável ao caso sem prometer causa não confirmada."
+    },
+    {
+      "Tema": "Compra recusada",
+      "Produto": "Cartão",
+      "Sentimento": "Negativo",
+      "Nível de Urgência": "Média",
+      "Quantidade": 2,
+      "Evidência": "“Meu cartão foi recusado mesmo com limite disponível e o atendimento não explicou o motivo.”",
+      "Ação Sugerida": "Produto: apresentar motivo compreensível e próximos passos. Atendimento: consultar status e evitar respostas genéricas."
+    },
+    {
+      "Tema": "Notificações e acompanhamento",
+      "Produto": "Conta Corrente",
+      "Sentimento": "Negativo",
+      "Nível de Urgência": "Média",
+      "Quantidade": 1,
+      "Evidência": "“As notificações chegam atrasadas e não consigo acompanhar a movimentação em tempo real.”",
+      "Ação Sugerida": "Produto: revisar atraso de alertas e indicar horário da última atualização. Atendimento: explicar canais alternativos de consulta."
+    },
+    {
+      "Tema": "Navegação e clareza no app",
+      "Produto": "Conta Corrente",
+      "Sentimento": "Positivo",
+      "Nível de Urgência": "Baixa",
+      "Quantidade": 6,
+      "Evidência": "“A navegação está limpa e consigo resolver quase tudo sem ir à agência.”",
+      "Ação Sugerida": "Produto: melhorar busca, atalhos e rotulagem das opções citadas. Atendimento: orientar por passos curtos e atualizados."
+    },
+    {
+      "Tema": "Cartão virtual, bloqueio e alertas",
+      "Produto": "Cartão",
+      "Sentimento": "Positivo",
+      "Nível de Urgência": "Baixa",
+      "Quantidade": 4,
+      "Evidência": "“Recebi aviso da compra imediatamente e consegui bloquear o cartão com facilidade.”",
+      "Ação Sugerida": "Produto: preservar e destacar os fluxos elogiados de autonomia e segurança. Atendimento: incentivar o autosserviço quando adequado."
+    },
+    {
+      "Tema": "Atendimento e resolução",
+      "Produto": "Conta Corrente",
+      "Sentimento": "Negativo",
+      "Nível de Urgência": "Baixa",
+      "Quantidade": 4,
+      "Evidência": "“Fiquei aguardando atendimento por muito tempo e a ligação caiu antes da resolução.”",
+      "Ação Sugerida": "Produto: preservar contexto ao transferir do bot para humano. Atendimento: reduzir repetição e adotar confirmação explícita da resolução."
+    },
+    {
+      "Tema": "Chaves e limites do Pix",
+      "Produto": "Pix",
+      "Sentimento": "Negativo",
+      "Nível de Urgência": "Baixa",
+      "Quantidade": 3,
+      "Evidência": "“Enviei um Pix para a chave errada e não achei orientação clara para tentar recuperar o valor.”",
+      "Ação Sugerida": "Produto: manter confirmações claras e revisar mensagens contraditórias. Atendimento: roteiro de cadastro e alteração de limites."
+    },
+    {
+      "Tema": "Outros / causa não determinada",
+      "Produto": "Pix",
+      "Sentimento": "Positivo",
+      "Nível de Urgência": "Baixa",
+      "Quantidade": 3,
+      "Evidência": "“A transferência foi concluída em segundos e a mensagem de confirmação trouxe todos os dados.”",
+      "Ação Sugerida": "Produto e Atendimento: coletar mais contexto antes de priorizar; os comentários atuais não determinam uma causa comum."
+    }
+  ],
+  "prioridades": [
+    {
+      "Tema": "Instabilidade ou atraso do Pix",
+      "Produto": "Pix",
+      "Sentimento": "Negativo",
+      "Nível de Urgência": "Alta",
+      "Quantidade": 9,
+      "Evidência": "“O valor saiu da conta, mas o destinatário não recebeu e não informaram prazo para solução.”",
+      "Ação Sugerida": "Produto: exibir status, prazo e orientação acionável para transações pendentes. Atendimento: roteiro único para rastreio e prazo de retorno."
+    },
+    {
+      "Tema": "Segurança e contestação",
+      "Produto": "Cartão",
+      "Sentimento": "Negativo",
+      "Nível de Urgência": "Alta",
+      "Quantidade": 7,
+      "Evidência": "“Apareceu uma compra que não reconheço na fatura e não encontrei um jeito rápido de contestar pelo aplicativo.”",
+      "Ação Sugerida": "Produto: destacar bloqueio e contestação no app. Atendimento: priorizar suspeita de fraude e explicar etapas e prazos."
+    },
+    {
+      "Tema": "Acesso e autenticação",
+      "Produto": "Conta Corrente",
+      "Sentimento": "Negativo",
+      "Nível de Urgência": "Alta",
+      "Quantidade": 4,
+      "Evidência": "“O código de acesso não chega e fiquei bloqueado fora da conta.”",
+      "Ação Sugerida": "Produto: oferecer recuperação de acesso e alternativa à biometria. Atendimento: roteiro específico para desbloqueio e falhas pós-atualização."
+    }
+  ],
+  "reclamacoes_mais_frequentes": [
+    {
+      "Tema": "Instabilidade ou atraso do Pix",
+      "Quantidade": 8,
+      "Evidência": "“O Pix ficou processando e o dinheiro só chegou muito tempo depois. Fiquei sem saber se devia tentar novamente.”"
+    },
+    {
+      "Tema": "Segurança e contestação",
+      "Quantidade": 6,
+      "Evidência": "“Apareceu uma compra que não reconheço na fatura e não encontrei um jeito rápido de contestar pelo aplicativo.”"
+    },
+    {
+      "Tema": "Falhas e desempenho do app",
+      "Quantidade": 5,
+      "Evidência": "“O aplicativo encerra sozinho quando tento abrir o extrato.”"
+    }
+  ],
+  "elogios_mais_frequentes": [
+    {
+      "Tema": "Cartão virtual, bloqueio e alertas",
+      "Quantidade": 3,
+      "Evidência": "“Gostei de criar o cartão virtual em poucos segundos para comprar com mais segurança.”"
+    },
+    {
+      "Tema": "Navegação e clareza no app",
+      "Quantidade": 3,
+      "Evidência": "“A organização da tela inicial melhorou e agora encontro o saldo e o extrato rapidamente.”"
+    },
+    {
+      "Tema": "Outros / causa não determinada",
+      "Quantidade": 2,
+      "Evidência": "“A transferência foi concluída em segundos e a mensagem de confirmação trouxe todos os dados.”"
+    }
+  ]
+}

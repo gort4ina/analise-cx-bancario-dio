@@ -1,0 +1,61 @@
+﻿ID;Data do feedback;Canal de origem;Produto relacionado;Nota de satisfação;Texto descritivo do cliente;Tema Central;Sentimento;Urgência de Resolução
+FB-001;2026-04-02;App;Pix;1;O Pix ficou processando e o dinheiro só chegou muito tempo depois. Fiquei sem saber se devia tentar novamente.;Instabilidade ou atraso do Pix;Negativo;Baixa
+FB-002;2026-04-03;Redes Sociais;Cartão;1;Apareceu uma compra que não reconheço na fatura e não encontrei um jeito rápido de contestar pelo aplicativo.;Segurança e contestação;Negativo;Alta
+FB-003;2026-04-04;SAC;Conta Corrente;2;O aplicativo encerra sozinho quando tento abrir o extrato.;Falhas e desempenho do app;Negativo;Média
+FB-004;2026-04-05;App;Pix;5;O Pix por QR Code foi rápido e o comprovante apareceu na hora.;Comprovante do Pix;Positivo;Baixa
+FB-005;2026-04-06;SAC;Cartão;2;Meu cartão foi recusado mesmo com limite disponível e o atendimento não explicou o motivo.;Compra recusada;Negativo;Média
+FB-006;2026-04-07;Redes Sociais;Conta Corrente;1;Depois da atualização não consigo entrar com a biometria e a senha também apresenta erro.;Acesso e autenticação;Negativo;Média
+FB-007;2026-04-08;App;Cartão;4;Gostei de criar o cartão virtual em poucos segundos para comprar com mais segurança.;Cartão virtual, bloqueio e alertas;Positivo;Baixa
+FB-008;2026-04-09;SAC;Pix;1;Enviei um Pix para a chave errada e não achei orientação clara para tentar recuperar o valor.;Chaves e limites do Pix;Negativo;Baixa
+FB-009;2026-04-10;App;Conta Corrente;3;O aplicativo funciona, mas demoro para localizar onde atualizar meus dados.;Navegação e clareza no app;Neutro;Baixa
+FB-010;2026-04-11;Redes Sociais;Pix;2;O Pix agendado não foi realizado no horário e eu só percebi quando o fornecedor cobrou.;Instabilidade ou atraso do Pix;Negativo;Média
+FB-011;2026-04-12;SAC;Cartão;1;Paguei a fatura e o limite ainda não foi liberado. Preciso usar o cartão hoje.;Cobranças e fatura;Negativo;Média
+FB-012;2026-04-13;App;Conta Corrente;5;O reconhecimento facial funcionou de primeira e consegui acessar a conta rapidamente.;Acesso e autenticação;Positivo;Baixa
+FB-013;2026-04-14;Redes Sociais;Cartão;2;A fatura mostra uma cobrança duplicada e o botão de contestação fica escondido.;Segurança e contestação;Negativo;Alta
+FB-014;2026-04-15;SAC;Pix;2;O comprovante do Pix não abre e o atendimento pediu para eu tentar mais tarde.;Comprovante do Pix;Negativo;Média
+FB-015;2026-04-16;App;Conta Corrente;1;O app fica em tela branca quando tento pagar uma conta.;Falhas e desempenho do app;Negativo;Baixa
+FB-016;2026-04-17;Redes Sociais;Cartão;5;Recebi aviso da compra imediatamente e consegui bloquear o cartão com facilidade.;Cartão virtual, bloqueio e alertas;Positivo;Baixa
+FB-017;2026-04-18;SAC;Conta Corrente;2;O robô repete as mesmas opções e não transfere para um atendente humano.;Atendimento e resolução;Negativo;Baixa
+FB-018;2026-04-19;App;Pix;4;Cadastrar uma nova chave Pix foi simples e a confirmação foi clara.;Chaves e limites do Pix;Positivo;Baixa
+FB-019;2026-04-20;Redes Sociais;Cartão;1;Solicitei o cancelamento de uma cobrança, mas cada atendente passa uma orientação diferente.;Cobranças e fatura;Negativo;Baixa
+FB-020;2026-04-21;SAC;Pix;1;O valor saiu da conta, mas o destinatário não recebeu e não informaram prazo para solução.;Instabilidade ou atraso do Pix;Negativo;Alta
+FB-021;2026-04-22;App;Conta Corrente;4;A organização da tela inicial melhorou e agora encontro o saldo e o extrato rapidamente.;Navegação e clareza no app;Positivo;Baixa
+FB-022;2026-04-23;SAC;Cartão;3;Consegui aumentar o limite, mas o processo demorou mais do que eu esperava.;Limite do cartão;Negativo;Média
+FB-023;2026-04-24;Redes Sociais;Pix;1;O Pix está indisponível justamente no momento em que preciso pagar.;Instabilidade ou atraso do Pix;Negativo;Alta
+FB-024;2026-04-25;App;Cartão;2;"Não consigo visualizar a fatura detalhada; a tela carrega e volta para o início.";Cobranças e fatura;Negativo;Média
+FB-025;2026-05-02;SAC;Conta Corrente;1;Fiquei aguardando atendimento por muito tempo e a ligação caiu antes da resolução.;Atendimento e resolução;Negativo;Baixa
+FB-026;2026-05-03;App;Pix;5;A transferência foi concluída em segundos e a mensagem de confirmação trouxe todos os dados.;Outros / causa não determinada;Positivo;Baixa
+FB-027;2026-05-04;Redes Sociais;Cartão;1;Foi cobrada uma anuidade que eu não esperava e não há explicação clara na fatura.;Cobranças e fatura;Negativo;Média
+FB-028;2026-05-05;App;Conta Corrente;2;As notificações chegam atrasadas e não consigo acompanhar a movimentação em tempo real.;Notificações e acompanhamento;Negativo;Média
+FB-029;2026-05-06;SAC;Pix;2;O atendente confirmou a instabilidade do Pix, mas não soube dizer quando voltaria.;Instabilidade ou atraso do Pix;Negativo;Baixa
+FB-030;2026-05-07;Redes Sociais;Cartão;4;O ajuste de limite pelo aplicativo foi fácil e a resposta chegou no mesmo dia.;Limite do cartão;Positivo;Baixa
+FB-031;2026-05-08;App;Conta Corrente;1;O código de acesso não chega e fiquei bloqueado fora da conta.;Acesso e autenticação;Negativo;Alta
+FB-032;2026-05-09;SAC;Cartão;2;A compra foi recusada duas vezes e só consegui concluir usando outro banco.;Compra recusada;Negativo;Baixa
+FB-033;2026-05-10;App;Pix;1;Tentei fazer o Pix três vezes e apareceu erro genérico sem dizer o que fazer.;Instabilidade ou atraso do Pix;Negativo;Baixa
+FB-034;2026-05-11;Redes Sociais;Conta Corrente;4;O extrato está mais fácil de entender depois da última atualização.;Navegação e clareza no app;Positivo;Baixa
+FB-035;2026-05-12;SAC;Cartão;1;Há duas cobranças iguais na fatura e ainda não recebi retorno da contestação.;Segurança e contestação;Negativo;Alta
+FB-036;2026-05-13;App;Pix;3;O Pix funcionou, mas a confirmação demorou e fiquei inseguro.;Outros / causa não determinada;Negativo;Baixa
+FB-037;2026-05-14;Redes Sociais;Conta Corrente;2;O aplicativo está muito lento para abrir qualquer opção.;Falhas e desempenho do app;Negativo;Média
+FB-038;2026-05-15;SAC;Pix;4;O atendente localizou a transferência e explicou o prazo com clareza.;Atendimento e resolução;Positivo;Baixa
+FB-039;2026-05-16;App;Cartão;5;Bloqueei e desbloqueei o cartão pelo app sem precisar ligar.;Cartão virtual, bloqueio e alertas;Positivo;Baixa
+FB-040;2026-05-17;Redes Sociais;Conta Corrente;1;Não consigo acessar a conta desde ontem porque a biometria parou de funcionar.;Acesso e autenticação;Negativo;Alta
+FB-041;2026-05-18;SAC;Pix;1;Recebi mensagem de possível golpe após o Pix e não encontrei acesso rápido ao suporte.;Segurança e contestação;Negativo;Alta
+FB-042;2026-05-19;App;Cartão;2;O pagamento da fatura consta como recebido, mas o limite continua preso.;Cobranças e fatura;Negativo;Média
+FB-043;2026-05-20;Redes Sociais;Conta Corrente;3;Seria útil poder personalizar os atalhos da tela inicial.;Navegação e clareza no app;Neutro;Baixa
+FB-044;2026-05-21;SAC;Pix;2;A chave foi cadastrada, porém o app exibiu mensagens contraditórias durante o processo.;Chaves e limites do Pix;Negativo;Baixa
+FB-045;2026-05-22;App;Cartão;4;A notificação de vencimento da fatura me ajudou a pagar no prazo.;Cobranças e fatura;Positivo;Baixa
+FB-046;2026-05-23;Redes Sociais;Conta Corrente;1;O app fecha quando tento anexar um documento para atualizar o cadastro.;Falhas e desempenho do app;Negativo;Média
+FB-047;2026-06-01;SAC;Cartão;1;Não reconheço a compra e fiquei mais de vinte minutos esperando para falar com alguém.;Segurança e contestação;Negativo;Alta
+FB-048;2026-06-02;App;Pix;5;Gostei do aviso antes de confirmar o nome do destinatário.;Outros / causa não determinada;Positivo;Baixa
+FB-049;2026-06-03;Redes Sociais;Conta Corrente;2;A busca do aplicativo não encontra a opção de segunda via.;Navegação e clareza no app;Negativo;Baixa
+FB-050;2026-06-04;SAC;Cartão;3;O cartão novo chegou, mas não estava claro como fazer o desbloqueio.;Cartão virtual, bloqueio e alertas;Neutro;Baixa
+FB-051;2026-06-05;App;Pix;1;O valor foi debitado e a operação ficou pendente sem previsão.;Instabilidade ou atraso do Pix;Negativo;Alta
+FB-052;2026-06-06;Redes Sociais;Conta Corrente;5;A navegação está limpa e consigo resolver quase tudo sem ir à agência.;Navegação e clareza no app;Positivo;Baixa
+FB-053;2026-06-07;SAC;Cartão;2;Meu limite diminuiu sem uma explicação que eu consiga entender.;Limite do cartão;Negativo;Média
+FB-054;2026-06-08;App;Pix;2;"Não consigo compartilhar o comprovante; o botão não responde.";Comprovante do Pix;Negativo;Média
+FB-055;2026-06-09;Redes Sociais;Conta Corrente;1;O aplicativo pede atualização, mas a loja informa que já está atualizado.;Falhas e desempenho do app;Negativo;Baixa
+FB-056;2026-06-10;SAC;Cartão;5;O atendente bloqueou a compra suspeita e explicou os próximos passos com objetividade.;Segurança e contestação;Positivo;Baixa
+FB-057;2026-06-11;App;Pix;1;O Pix agendado sumiu da lista e não sei se será pago.;Instabilidade ou atraso do Pix;Negativo;Média
+FB-058;2026-06-12;Redes Sociais;Conta Corrente;2;O chat encerrou antes de concluir meu atendimento e tive que começar novamente.;Atendimento e resolução;Negativo;Baixa
+FB-059;2026-06-13;SAC;Cartão;1;A cobrança contestada reapareceu na fatura seguinte sem qualquer explicação.;Segurança e contestação;Negativo;Alta
+FB-060;2026-06-14;App;Pix;4;O limite noturno do Pix ficou claro e consegui alterá-lo sem dificuldade.;Instabilidade ou atraso do Pix;Positivo;Baixa
