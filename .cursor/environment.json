@@ -1,0 +1,4 @@
+{
+  "name": "Análise de Feedbacks Bancários (CX/DIO)",
+  "install": "python3 --version && python3 src/analisar_feedbacks.py"
+}
